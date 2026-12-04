@@ -1,8 +1,15 @@
 # 🏦 Loan Portfolio & Financial Performance Analysis
 
-\<p align="center">   \<strong>A BFSI Data Analytics Project using MySQL & Microsoft Excel\</strong> \</p>
+<p align="center">
+  <strong>A BFSI Data Analytics Project using MySQL & Microsoft Excel</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Domain-BFSI-blue?style=for-the-badge](https://img.shields.io/badge/Domain-BFSI-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Analytics-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Analytics-Microsoft%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Project-Portfolio%20Analysis-success?style=for-the-badge](https://img.shields.io/badge/Project-Portfolio%20Analysis-success?style=for-the-badge)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Domain-BFSI-blue?style=for-the-badge" alt="BFSI" />
+  <img src="https://img.shields.io/badge/Database-MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/Analytics-Microsoft%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel" />
+  <img src="https://img.shields.io/badge/Project-Portfolio%20Analysis-success?style=for-the-badge" alt="Portfolio Analysis" />
+</p>
 
 ---
 
@@ -23,22 +30,22 @@ Using **MySQL** for data querying and **Microsoft Excel** for analysis and dashb
 
 ## 🛠️ Tools & Technologies
 
-| Tool               | Purpose                                       |
-| ------------------ | --------------------------------------------- |
-| 🐬 MySQL           | Data storage, SQL queries and analysis        |
+| Tool | Purpose |
+|---|---|
+| 🐬 MySQL | Data storage, SQL queries and analysis |
 | 📗 Microsoft Excel | Data cleaning, calculations and visualization |
-| 📊 Pivot Tables    | Summarizing business performance              |
-| 📈 Pivot Charts    | Visualizing financial trends                  |
+| 📊 Pivot Tables | Summarizing business performance |
+| 📈 Pivot Charts | Visualizing financial trends |
 
 ## 🗂️ Dataset Structure
 
 The project contains three relational datasets:
 
-| Table         | Description                                           |
-| ------------- | ----------------------------------------------------- |
-| 👥 Customers  | Customer details, demographics, city and income       |
-| 🏦 Loans      | Loan applications, amounts, interest rates and status |
-| 💳 Repayments | Due amounts, paid amounts and payment status          |
+| Table | Description |
+|---|---|
+| 👥 Customers | Customer details, demographics, city and income |
+| 🏦 Loans | Loan applications, amounts, interest rates and status |
+| 💳 Repayments | Due amounts, paid amounts and payment status |
 
 ## 🔍 SQL Skills Demonstrated
 
@@ -62,8 +69,6 @@ The project contains three relational datasets:
 - KPI calculations and dashboard creation
 
 ## 📈 Key Business Metrics
-
-The analysis focuses on:
 
 - Total Loan Applications
 - Loan Approval Rate
@@ -109,10 +114,10 @@ This project uses **synthetic data** created for educational and portfolio purpo
 
 **Shubham Namdeo**
 
-🎓 Computer Science Engineering
+🎓 Computer Science Engineering  
 💻 Aspiring Data Analyst | SQL | Excel | BFSI Analytics
 
-📧 Email: [shubhamnamdeojso4157@gmail.com](mailto\:shubhamnamdeojso4157@gmail.com)
+📧 Email: [shubhamnamdeojso4157@gmail.com](mailto:shubhamnamdeojso4157@gmail.com)
 
 ---
 
